@@ -1,0 +1,5 @@
+Requested seasons: 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017; regular season only.
+Single primary test: adjusted net EPA/play in the ±2-yard window.
+Qualifying attempts: 1,517; conversion-flag/yardage-margin disagreements: 4; attempts with future same-half plays: 1,279.
+  Net-EPA follow-up: 1,279 attempt windows with future plays; 32,742 future run/pass plays across 948 games
+  ±2-yard net-EPA adjusted pre-snap controls (PRIMARY HOLDOUT TEST): -0.0221 EPA/play (SE 0.0148; 95% CI -0.0512 to +0.0069; MDE=2.8×SE 0.0415; p=0.135; N=1,279 attempt windows; 948 games) — no meaningful carryover; the 95% CI rules out a lift above +0.0069 EPA/play
