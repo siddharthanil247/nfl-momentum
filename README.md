@@ -18,9 +18,9 @@ The first run downloads play-by-play data from nflverse; runtime depends on the 
 
 | Script | Command | Approximate runtime |
 |---|---|---:|
-| Baseline momentum analysis | `python momentum.py` | about 1 minute |
-| Fourth-down exploratory analysis (2018–2025) | `python fourth_down.py` | about 1 minute |
-| Minnesota comeback chart | `python chart.py 2022_15_IND_MIN` | under 15 seconds |
+| Baseline momentum analysis | `python momentum.py` | about 1 minute 12 seconds |
+| Fourth-down exploratory analysis (2018–2025) | `python fourth_down.py` | about 35 seconds |
+| Minnesota comeback chart | `python chart.py 2022_15_IND_MIN` | about 10 seconds with data cached |
 | Recorded holdout reproduction | `python holdout.py --seasons 2010-2017` | about 1 minute |
 
 The 2010–2017 holdout has already been run once. Its recorded output is [results/holdout_2010_2017.txt](results/holdout_2010_2017.txt); the command above reproduces that recorded result and is not a new holdout test.
