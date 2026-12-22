@@ -12,8 +12,8 @@
 |---|---|---|
 | Does a momentum index predict the next drive? | 2018-2025, 38,539 drives | Not after controls: -0.001 EPA/play per SD (95% CI -0.007 to 0.005) |
 | Does the order of a team's drives matter? | Same | No more streaky than shuffled drives (p = 0.28) |
-| Do close fourth-down conversions lift later drives? | 2018-2025, 2,292 attempts | -0.003 EPA/play (95% CI -0.023 to 0.018) |
-| Same test, plan committed in advance | 2010-2017, 1,279 attempts | -0.022 EPA/play (95% CI -0.051 to 0.007) |
+| Do close fourth-down conversions lift later drives? | 2018-2025, 2,292 attempts with future plays | -0.003 EPA/play (95% CI -0.023 to 0.018) |
+| Same test, plan committed in advance | 2010-2017, 1,279 attempts with future plays | -0.022 EPA/play (95% CI -0.051 to 0.007) |
 
 EPA is expected points added. The holdout rules out an average lift above about 0.2 points over the rest of the half.
 
