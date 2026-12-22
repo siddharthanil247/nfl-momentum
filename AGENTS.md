@@ -40,8 +40,9 @@ Controls: spread, home field, starting field position, score, time remaining.
 3. Cluster standard errors by `game_id`.
 4. Shuffle drives within a team and game, never across games. This keeps
    that day's team quality fixed and tests only the order.
-5. 2018-2025 has already been explored. Choose methods on those seasons, then
-   run the final version once on 2010-2017. Do not look at 2010-2017 earlier.
+5. The prespecified 2010-2017 holdout was completed once after the 2018-2025
+   analysis. See `results/holdout_2010_2017.txt`. These seasons are no longer
+   unseen; do not describe a rerun as a new holdout test.
 6. Report every specification tried, including null results. Do not tune
    settings until something becomes significant.
 7. Report effect sizes and confidence intervals, not only p-values.
@@ -53,12 +54,14 @@ Controls: spread, home field, starting field position, score, time remaining.
 - After a change, run the code and show the actual output.
 
 ## Roadmap
-1. **Game chart.** `chart.py` takes a `game_id` and plots the momentum index
-   across the game from the home team's perspective, marking scores and
-   turnovers.
-2. **Fourth-down test.** Compare failed and successful fourth-down attempts,
-   focusing on plays that ended within 1-2 yards of the line to gain.
-   Measure each team's later drives, excluding the drive containing the
-   attempt. Control for score, time, field position and spread.
-3. **Holdout run.** Run the final specifications once on 2010-2017.
-4. **README.** Question, method, chart, results and limitations.
+All roadmap steps are complete.
+
+1. **Game chart — complete.** `chart.py` plots Minnesota's momentum index and
+   win probability for the 2022 Week 15 comeback, with scoring and turnover
+   markers and the halftime reset.
+2. **Fourth-down test — complete.** `fourth_down.py` reports next-drive and
+   exploratory net-EPA analyses for 2018-2025.
+3. **Holdout run — complete.** The single prespecified 2010-2017 test is
+   recorded in `results/holdout_2010_2017.txt`.
+4. **README — complete.** `README.md` contains the chart, conclusion and
+   reproduction commands.
