@@ -34,7 +34,7 @@ d["is_home"] = (sign == 1).astype(int)
 
 # 4. Does momentum entering a drive predict that drive?
 base = "epa ~ off_spread + is_home + y100 + diff + sec"
-for f in ["epa ~ off_mom", base + " + off_mom"]:
+for f in ["epa ~ off_mom", base + " + off_mom", "epa ~ off_spread + off_mom"]:
     m = smf.wls(f, d, weights=d.n).fit(cov_type="cluster", cov_kwds={"groups": d.game_id.astype("category").cat.codes})
     print(f"{f}\n  coef {m.params['off_mom']:.4f}  95% CI {m.conf_int().loc['off_mom'].round(4).tolist()}  p={m.pvalues['off_mom']:.3f}")
 print(len(d), "drives", d.game_id.nunique(), "games")

@@ -19,7 +19,7 @@ EPA is expected points added. The holdout rules out an average lift above about 
 
 ## Why momentum looks real
 
-Before any controls, teams with more momentum do play better on their next drive (+0.007 EPA/play per SD, 95% CI 0.002 to 0.012). Adding the full set of game-situation controls removes most of that relationship. Good teams string together good drives because they are good.
+Before any controls, teams with more momentum do play better on their next drive (+0.007 EPA/play per SD, 95% CI 0.002 to 0.012). Adding only the point spread cuts that by about 75%, to +0.002 (95% CI -0.003 to 0.007). This suggests that much of what looks like momentum is team strength: good teams string together good drives because they are good.
 
 ## Method
 
