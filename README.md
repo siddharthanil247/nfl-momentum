@@ -30,7 +30,7 @@ I defined momentum as recent success that predicts future performance beyond wha
 3. **Shuffle test.** Each team's drives are reordered within a game 2,000 times to see whether the real order is unusually streaky.
 4. **Fourth-down test.** Converted and failed attempts that finished within 2 yards of the line to gain are compared on net EPA per play, from the end of that drive through the end of the half.
 
-I developed the methods on 2018-2025, then committed the fourth-down test and its decision rule before loading 2010-2017. The plan is in [HOLDOUT_PLAN.md](HOLDOUT_PLAN.md) (`cd133f8`), and the results were committed separately (`c2020dc`).
+I developed the methods on 2018-2025, then committed the fourth-down test and its decision rule before loading 2010-2017. The plan is in [HOLDOUT_PLAN.md](HOLDOUT_PLAN.md) (`457acf9`), and the results were committed separately (`46dc463`).
 
 ## Limitations
 
